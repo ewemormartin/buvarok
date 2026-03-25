@@ -1,0 +1,32 @@
+<!--
+* File: diver.html
+* Author: Ewemor Martin
+* Copyright: 2026, Ewemor Martin
+* Group: Szoft II-N
+* Date: 2026-03-11
+* Github: https://github.com/ewemormartin/
+* Licenc: MIT
+-->
+<div class="container mt-4">
+  <h1>Búvárok</h1>
+  <div class="mb-3">
+    <label for="search" class="form-label">Szűrés név alapján:</label>
+    <input type="text" id="search" class="form-control w-50" [(ngModel)]="searchText">
+  </div>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>Id</th><th>Név</th><th>Kor</th><th>Neme</th><th>Magasság</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let buvar of filteredBuvarok">
+        <td>{{ buvar.id }}</td>
+        <td>{{ buvar.nev }}</td>
+        <td>{{ buvar.kor }}</td>
+        <td>{{ buvar.neme }}</td>
+        <td>{{ buvar.magassag }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
